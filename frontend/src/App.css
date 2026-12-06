@@ -81,15 +81,6 @@
   color: #94a3b8;
 }
 
-.prototype-dot {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  background: #38bdf8;
-  border-radius: 50%;
-  margin-right: 8px;
-}
-
 /* Main content */
 
 .main-content {
@@ -138,18 +129,6 @@
   color: #e2e8f0;
   padding: 10px 14px;
   min-width: 190px;
-}
-
-/* Prototype banner */
-
-.prototype-banner {
-  background: #102b40;
-  border: 1px solid #24516b;
-  color: #7dd3fc;
-  padding: 13px 16px;
-  border-radius: 8px;
-  font-size: 13px;
-  margin-bottom: 25px;
 }
 
 /* Mobile layout */

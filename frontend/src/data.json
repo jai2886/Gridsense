@@ -1,0 +1,130 @@
+
+{
+  "plant": {
+    "name": "Farm Solar Array",
+    "systemId": 2107,
+    "location": "Arbuckle, California",
+    "capacity": 893,
+    "totalInverters": 24,
+    "inverterModel": "ABB TRIO-27.6"
+  },
+
+  "inverters": [
+    {"id": 1, "status": "Normal"},
+    {"id": 2, "status": "Equipment fault"},
+    {"id": 3, "status": "Normal"},
+    {"id": 4, "status": "Normal"},
+    {"id": 5, "status": "Normal"},
+    {"id": 6, "status": "Normal"},
+    {"id": 7, "status": "Suspected cyberattack"},
+    {"id": 8, "status": "Normal"},
+    {"id": 9, "status": "Normal"},
+    {"id": 10, "status": "Normal"},
+    {"id": 11, "status": "Normal"},
+    {"id": 12, "status": "Normal"},
+    {"id": 13, "status": "Benign environmental change"},
+    {"id": 14, "status": "Benign environmental change"},
+    {"id": 15, "status": "Benign environmental change"},
+    {"id": 16, "status": "Benign environmental change"},
+    {"id": 17, "status": "Normal"},
+    {"id": 18, "status": "Normal"},
+    {"id": 19, "status": "Normal"},
+    {"id": 20, "status": "Normal"},
+    {"id": 21, "status": "Normal"},
+    {"id": 22, "status": "Normal"},
+    {"id": 23, "status": "Normal"},
+    {"id": 24, "status": "Normal"}
+  ],
+
+  "alerts": [
+    {
+      "id": "ALT-003",
+      "inverters": [7],
+      "label": "Suspected cyberattack",
+      "title": "Abnormal AC power reading",
+      "date": "2021-06-15",
+      "startTime": "11:05",
+      "detectedTime": "11:15",
+      "measured": 22.5,
+      "expected": 19.6,
+      "unit": "kW",
+      "status": "Open",
+      "explanation": "Reported AC power exceeds the DC input of 20.0 kW. An inverter cannot produce more energy than it receives.",
+      "failedChecks": [
+        "Inverter efficiency",
+        "AC consistency",
+        "Neighbour agreement"
+      ],
+      "recommendation": "Ask the security team to investigate the reported readings.",
+      "assignedTo": "Unassigned",
+      "notes": [],
+      "chart": {
+        "times": ["10:55", "11:00", "11:05", "11:10", "11:15"],
+        "measured": [19.2, 19.4, 22.5, 22.5, 22.5],
+        "expected": [19.2, 19.4, 19.6, 19.6, 19.6]
+      }
+    },
+
+    {
+      "id": "ALT-002",
+      "inverters": [2],
+      "label": "Equipment fault",
+      "title": "Reduced inverter output",
+      "date": "2021-06-15",
+      "startTime": "10:30",
+      "detectedTime": "10:40",
+      "measured": 16.8,
+      "expected": 20.0,
+      "unit": "kW",
+      "status": "Open",
+      "explanation": "The inverter is producing 16% less power than neighbouring inverters, suggesting a possible disconnected solar panel string.",
+      "failedChecks": [
+        "Array output",
+        "Neighbour agreement"
+      ],
+      "recommendation": "Ask the maintenance team to inspect the solar panel strings.",
+      "assignedTo": "Unassigned",
+      "notes": [],
+      "chart": {
+        "times": ["10:20", "10:25", "10:30", "10:35", "10:40"],
+        "measured": [19.5, 19.8, 16.8, 16.8, 16.8],
+        "expected": [19.5, 19.8, 20.0, 20.0, 20.0]
+      }
+    },
+
+    {
+      "id": "ALT-001",
+      "inverters": [13, 14, 15, 16],
+      "label": "Benign environmental change",
+      "title": "Passing cloud detected",
+      "date": "2021-06-15",
+      "startTime": "09:30",
+      "detectedTime": "09:40",
+      "measured": 12.0,
+      "expected": 20.0,
+      "unit": "kW",
+      "status": "Open",
+      "explanation": "Several neighbouring inverters experienced a similar reduction in power output, suggesting a passing cloud.",
+      "failedChecks": [
+        "Array output",
+        "Neighbour agreement"
+      ],
+      "recommendation": "Continue monitoring. No immediate equipment intervention is recommended.",
+      "assignedTo": "Unassigned",
+      "notes": [],
+      "chart": {
+        "times": ["09:20", "09:25", "09:30", "09:35", "09:40"],
+        "measured": [19.2, 19.6, 12.0, 12.0, 12.0],
+        "expected": [19.2, 19.6, 20.0, 20.0, 20.0]
+      }
+    }
+  ],
+
+  "roles": [
+    "Operator",
+    "Maintenance technician",
+    "Security analyst",
+    "Plant manager",
+    "Administrator"
+  ]
+}

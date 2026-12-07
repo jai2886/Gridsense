@@ -1,0 +1,44 @@
+{
+  "site": {
+    "latitude": 38.996306,
+    "longitude": -122.134111,
+    "timezone": "America/Los_Angeles",
+    "module_key": "Hyundai_Heavy_Industries_Green_Energy_Co__HiS_M310TI",
+    "inverter_key": "ABB__TRIO_27_6_TL_OUTD_S1B_US_480__480V_",
+    "modules_per_string": 20,
+    "strings_per_inverter": 6
+  },
+  "thresholds": {
+    "array_output": 0.15,
+    "dc_voltage": 0.06,
+    "inverter_efficiency_points": 4.0,
+    "ac_above_dc_margin": 0.01,
+    "ac_consistency": 0.04,
+    "neighbour_agreement": 0.10
+  },
+  "alert_engine": {
+    "readings_to_open": 3,
+    "readings_to_close": 3
+  },
+  "operating_windows": {
+    "poa_min_wm2": 200,
+    "sun_min_deg_array_and_voltage": 20,
+    "sun_min_deg_neighbour": 15,
+    "output_limit_kw": 29.5,
+    "steady_sky_cv_max": 0.10,
+    "steady_sky_readings": 12,
+    "steady_sky_min_readings": 10,
+    "efficiency_dc_min_kw": 5,
+    "efficiency_dc_max_kw": 27,
+    "ac_consistency_ac_min_kw": 5,
+    "neighbour_fleet_min_kw": 5
+  },
+  "site_wide": {
+    "min_inverters": 4,
+    "window_readings": 3
+  },
+  "healthy_data_filter": {
+    "dropout_minutes_per_day": 15,
+    "neighbour_ratio_band": 0.08
+  }
+}

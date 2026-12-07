@@ -1,0 +1,132 @@
+{
+ "year": "2020",
+ "healthy_data": {
+  "dropout_inverter_days": 528,
+  "output_loss_inverter_days": 935,
+  "excluded_inverter_days": 1372,
+  "healthy_inverter_weeks": 1058.9
+ },
+ "baselines": {
+  "k1_median_min_max": [
+   0.927,
+   0.906,
+   0.951
+  ],
+  "k2_median": 0.987,
+  "efficiency_offset_points_median_min_max": [
+   0.11,
+   -1.21,
+   0.88
+  ],
+  "ac_constant_median_min_max": [
+   2.989,
+   2.976,
+   3.012
+  ],
+  "neighbour_factor_min_max": [
+   0.99,
+   1.011
+  ],
+  "month_hour_factor_check1_min_max": [
+   0.516,
+   1.32
+  ],
+  "month_hour_factor_check2_min_max": [
+   0.958,
+   1.026
+  ]
+ },
+ "thresholds": {
+  "array_output": 0.15,
+  "dc_voltage": 0.06,
+  "inverter_efficiency_points": 4.0,
+  "ac_above_dc_margin": 0.01,
+  "ac_consistency": 0.04,
+  "neighbour_agreement": 0.1
+ },
+ "healthy_residual_percentiles_p50_p95_p99_p99.5": {
+  "array_output": [
+   0.0176,
+   0.0693,
+   0.1709,
+   0.4116
+  ],
+  "dc_voltage": [
+   0.0107,
+   0.0406,
+   0.0608,
+   0.0961
+  ],
+  "ac_consistency": [
+   0.0028,
+   0.013,
+   0.0245,
+   0.0303
+  ],
+  "neighbour_agreement": [
+   0.0033,
+   0.0161,
+   0.0955,
+   0.1825
+  ],
+  "inverter_efficiency_points": [
+   0.4879,
+   1.6123,
+   4.2859,
+   7.8601
+  ]
+ },
+ "single_failed_readings": 17694,
+ "alerts": {
+  "total": 1033,
+  "site_wide": 751,
+  "one_to_three_inverters": 282,
+  "total_per_inverter_week": 0.976,
+  "one_to_three_per_inverter_week": 0.266,
+  "by_check_total": {
+   "array_output": 295,
+   "dc_voltage": 138,
+   "inverter_efficiency": 209,
+   "ac_consistency": 20,
+   "neighbour_agreement": 371
+  },
+  "by_check_one_to_three": {
+   "array_output": 14,
+   "dc_voltage": 35,
+   "inverter_efficiency": 208,
+   "ac_consistency": 4,
+   "neighbour_agreement": 21
+  }
+ },
+ "coverage_share_of_daylight_production_readings": {
+  "array_output_and_dc_voltage": 0.313,
+  "inverter_efficiency": 0.704,
+  "ac_consistency": 0.965,
+  "neighbour_agreement": 0.435
+ },
+ "ac_above_dc_share_of_healthy_readings": 0.0031,
+ "real_output_loss_periods": {
+  "periods": 40,
+  "periods_with_alert": 36,
+  "periods_3_days_or_more": 30,
+  "of_those_with_alert": 30,
+  "inverters_with_periods": 13
+ },
+ "string_layout_check": {
+  "voltage_ratio_measured_over_20xVmp": [
+   0.977,
+   0.999,
+   0.988
+  ],
+  "current_ratio_measured_over_Imp": [
+   5.54,
+   5.7,
+   5.65
+  ],
+  "readings_per_inverter_median": 10369
+ },
+ "run_time_seconds": {
+  "load_files": 6.3,
+  "checks_and_alerts_all_24_inverters": 19.8
+ }
+}
